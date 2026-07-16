@@ -1,6 +1,8 @@
 # 🎬 After Effects MCP Server
 
-![Node.js](https://img.shields.io/badge/node-%3E=14.x-brightgreen.svg)
+> **Custom repository:** This repository preserves the upstream implementation and adds a portable MCP configuration plus a complete Korean guide for Adobe After Effects 2026 and Codex. See **[README_KO.md](README_KO.md)** for installation, verification, troubleshooting, updates, and removal.
+
+![Node.js](https://img.shields.io/badge/node-%3E=18.x-brightgreen.svg)
 ![Build](https://img.shields.io/badge/build-passing-success)
 ![License](https://img.shields.io/github/license/Dakkshin/after-effects-mcp)
 ![Platform](https://img.shields.io/badge/platform-after%20effects-blue)
@@ -61,16 +63,16 @@
 ## ⚙️ Setup Instructions
 
 ### 🛠 Prerequisites
-- Adobe After Effects (2022 or later)
-- Node.js (v14 or later)
+- Adobe After Effects (2021 through 2026)
+- Node.js (v18 or later; v22 recommended)
 - npm or yarn package manager
 
 ### 📥 Installation
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Dakkshin/after-effects-mcp.git
-   cd after-effects-mcp
+   git clone https://github.com/yohaey/aftereffect_mcp_custom.git
+   cd aftereffect_mcp_custom
    ```
 
 2. **Install dependencies**
@@ -119,7 +121,7 @@ Go to your client (e.g., Claude or Cursor) and update your config file:
   "mcpServers": {
     "AfterEffectsMCP": {
       "command": "node",
-      "args": ["C:\\Users\\Dakkshin\\after-effects-mcp\\build\\index.js"]
+      "args": ["C:\\absolute\\path\\to\\aftereffect_mcp_custom\\build\\index.js"]
     }
   }
 }
